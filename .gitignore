@@ -1,0 +1,8 @@
+# Local-only working notes. Never commit private conversations, screenshots,
+# account details, or anything not already in the public record.
+*.local.md
+raw/
+screenshots/
+*.env
+.env
+.DS_Store
