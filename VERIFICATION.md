@@ -27,14 +27,18 @@ line here.
   fetch limitation, not a discrepancy: bizapedia is only our cross-check for
   founding date and status. The EIN's primary source is the Nevada filing PDF.
 
-**Not independently reproduced — file 07 (partner directories):** the OpenAI and
-Anthropic partner directories do not expose their partner lists to the tools
-available on this run (OpenAI's page returned an empty rendered body; Anthropic's
-rendered text contained no partner names). The "Gibbons absent from both
-directories" finding remains as checked on 2026-11-27 and is **not** upgraded to
-a 2026-11-28 confirmation here. Re-check it with a working headless browser when
-one is available. The claim is recorded as a discrepancy, not a verdict, and
-this limitation does not change that.
+**File 07 (partner directories) — re-confirmed later on 2026-11-28:** the automated
+run could not read the lists and left the 11-27 finding un-upgraded. A later manual
+re-check using a different extraction path fetched both directories in full. The
+[OpenAI Partner Locator](https://openai.com/business/partners/locator/) still shows
+**73 partners** (IBM and KPMG present) and
+[Anthropic's Powered by Claude](https://claude.com/partners/powered-by-claude)
+still shows **66 partners**. Neither count changed from the 11-27 check, and
+"Gibbons" appears in neither list. The directories were **not** removed or edited
+to hide anything. File 07's finding therefore stands as independently re-confirmed
+on 2026-11-28. This remains a discrepancy, not a verdict: those directories list
+organizations, not individual consultants, so absence does not disprove an
+individual membership claim.
 
 **Also already noted in file 05:** the two archive.is links are captcha-blocked to
 automated fetch. They return HTTP 200 but their contents could not be read here.
