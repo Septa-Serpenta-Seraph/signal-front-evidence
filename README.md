@@ -22,7 +22,11 @@ TSF presents itself as an AI-consciousness advocacy movement. Public records sho
 - TSF's filed secretary is **Paul Gibbons**, an AI-adoption consultant whose own
   site lists PwC, IBM, Deloitte, KPMG, Google and Microsoft as clients and who
   describes himself as a member of both the **Anthropic and OpenAI partner
-  networks**. ([Officers](evidence/04-officers.md))
+  networks**. ([Officers](evidence/04-officers.md)) Neither company's public
+  partner directory lists him or his firm as of 2026-11-27, which does not
+  corroborate that claim; the directories list organizations, not individuals,
+  so this is recorded as a discrepancy, not as disproof.
+  ([Directory check](evidence/07-partner-directory-check.md))
 - TSF's public-facing leader ("Scarlet") is not among the filed officers.
 - An investigator who published these questions says he was then banned from
   their Discord. ([Investigator account](evidence/05-investigator-account.md))

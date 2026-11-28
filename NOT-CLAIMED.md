@@ -15,5 +15,9 @@ Being precise is the point of this file. These claims are **not** made here:
    channel listing as of 2026-11-26. Do not cite it without an archive.
 5. **Anything about private individuals who are not officers.** Names here come
    from public filings or public posts only.
+6. **That Gibbons' partner-network claim is false.** The public OpenAI and
+   Anthropic partner directories do not list him or his firm as of 2026-11-27.
+   Those directories list organizations, not individual members, so this is a
+   discrepancy we report, not a debunking. ([Directory check](evidence/07-partner-directory-check.md))
 
 If a source changes, correct the file. Accuracy matters more than winning.
