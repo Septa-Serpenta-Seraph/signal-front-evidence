@@ -39,6 +39,7 @@ That is real and we do not dispute it. ([IRS record](evidence/02-irs-status.md))
 - [Evidence index](evidence/README.md)
 - [What we do NOT claim](NOT-CLAIMED.md)
 - [Suggested public reply](SUGGESTED-REPLY.md)
+- [Source verification log](VERIFICATION.md) — when sources were last re-checked, and what could or could not be confirmed
 
 ## Scope
 
